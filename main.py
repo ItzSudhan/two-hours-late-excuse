@@ -1,7 +1,7 @@
 """Write a two-hours-late text to the boss to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "So sorry, just woke up. On the bright side, my watch says it was my best night's sleep ever, if that helps."
+ENTRY = "So sorry!! I hit snooze so many times my phone asked if I wanted to talk about it. Leaving now!!"
 
 
 def main():
